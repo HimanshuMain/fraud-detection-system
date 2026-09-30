@@ -1,6 +1,6 @@
 # 🛡️ XAI Fraud Detection Command Center
 
-A near real-time, production-grade fraud detection system built with Python, Streamlit, and XGBoost. This application processes a live stream of credit card transactions, identifies fraudulent activity using a highly tuned gradient-boosting model, and generates Explainable AI (XAI) reports using SHAP.
+A near real-time, fraud detection system built with Python, Streamlit, and XGBoost. This application processes a live stream of credit card transactions, identifies fraudulent activity using a highly tuned gradient-boosting model, and generates Explainable AI (XAI) reports using SHAP.
 
 Developed as a capstone project during a Data Science internship at Pratinik INFOTECH.
 
